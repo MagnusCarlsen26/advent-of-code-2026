@@ -1,7 +1,6 @@
-use std::env;
 use std::fs;
 
-pub fn readInput(path: &str) -> String {
+pub fn read_input(path: &str) -> String {
     let inputContent = fs::read_to_string(path)
         .expect("Should have read file");
 
